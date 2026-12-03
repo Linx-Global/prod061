@@ -81,7 +81,8 @@ Public Class frmTTOTrackingSystem
 
         ' Set components for Machine 1 and Machine 2 based on printer type
         If sPrinterType = "TT0750" Or sPrinterType = "TT1000" Then
-            machine1Components = {"Sensor PCB", "Printhead PCBA", "Main PCB", "Printhead", "Light Box PCB"}
+            'machine1Components = {"Sensor PCB", "Printhead PCBA", "Main PCB", "Printhead", "Light Box PCB"}
+            machine1Components = {"Sensor PCB", "Printhead PCBA", "Main PCB", "Printhead"}
             machine2Components = {"PSU PCB", "Raiser PCB", "LCD Screen", "GUI PCB"}
         ElseIf sPrinterType = "TT0500" Then
             machine1Components = {"Printhead", "Raiser PCB", "Main PCB"}
@@ -140,7 +141,7 @@ Public Class frmTTOTrackingSystem
                 Case "Printhead PCBA" : txtComponent.Text = xLabel_Data.PrintheadPcba
                 Case "Main PCB" : txtComponent.Text = xLabel_Data.MainPcb
                 Case "Printhead" : txtComponent.Text = xLabel_Data.Printhead
-                Case "Light Box PCB" : txtComponent.Text = xLabel_Data.LightBoxPcb
+                'Case "Light Box PCB" : txtComponent.Text = xLabel_Data.LightBoxPcb
                 Case "Raiser PCB" : txtComponent.Text = xLabel_Data.RaiserPcb
 
             End Select
@@ -467,4 +468,5 @@ Public Class frmTTOTrackingSystem
     Private Sub AboutToolStripMenuItem_Click(sender As Object, e As EventArgs) Handles AboutToolStripMenuItem.Click
         frmReports.Show()
     End Sub
+
 End Class
