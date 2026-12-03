@@ -119,4 +119,7 @@ Public Class frmReports
         Return field
     End Function
 
+    Private Sub Panel6_Paint(sender As Object, e As PaintEventArgs) Handles Panel6.Paint
+
+    End Sub
 End Class
